@@ -22,9 +22,9 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: node build.mjs
-      - run: cp README.md dist/README.md
+      - run: cp README.md dist/MoreAlts/README.md
       - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
+          publish_dir: ./dist/MoreAlts
           enable_jekyll: true
