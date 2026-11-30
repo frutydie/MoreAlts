@@ -1,14 +1,1 @@
-{
-  "name": "MoreAlts+",
-  "description": "Adds ability to safely add more alts to Discord, plus unlocks Discord's own native multi-account switcher.",
-  "authors": [
-    {
-      "name": "frutydie"
-    }
-  ],
-  "main": "index.js",
-  "vendetta": {
-    "icon": "ic_full_server_gating_24px"
-  },
-  "hash": "eb1f5a37dd6a7b3241de8c70b14508a1477118e0984095a81b46ca4c3b44e30b"
-}
+{"name":"MoreAlts+","description":"Adds ability to safely add more alts to Discord, plus unlocks Discord's own native multi-account switcher.","authors":[{"name":"frutydie"}],"main":"index.js","vendetta":{"icon":"ic_full_server_gating_24px"},"hash":"28c4b3ba1694632385e3051eddb086ffa9e65ee738d8761aa5ce1a664982f23d"}
