@@ -10,14 +10,6 @@ In Revenge/Vendetta, open the plugin installer and use this manifest URL:
 
 The compiled plugin bundle is available at the repository root as `index.js`, and the matching manifest is `manifest.json`.
 
-## Material You theme
-
-Install the Material You theme from this URL:
-
-`https://raw.githubusercontent.com/frutydie/MoreAlts/main/themes/material-you-google.json`
-
-In Revenge, open **Settings → Themes**, paste the URL, and press **Install**. Themes++ is recommended for the icon overlays and enhanced theme compatibility.
-
 ## Included features
 
 - Native profile-bar account switcher button beside the notification control.
