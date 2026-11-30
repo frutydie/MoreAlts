@@ -4,11 +4,11 @@ A modern MoreAlts account switcher plugin for Revenge/Vendetta Discord Android c
 
 ## Install
 
-In Revenge/Vendetta, open the plugin installer and use this manifest URL:
+In Revenge/Vendetta, open the plugin installer and use this plugin directory URL:
 
-`https://raw.githubusercontent.com/frutydie/MoreAlts/refs/heads/main/manifest.json`
+`https://cdn.jsdelivr.net/gh/frutydie/MoreAlts@ed0bf16`
 
-The compiled plugin bundle is available at the repository root as `index.js`, and the matching manifest is `manifest.json`.
+Revenge automatically appends `/manifest.json` and then downloads the `index.js` entrypoint from this directory.
 
 ## Included features
 
